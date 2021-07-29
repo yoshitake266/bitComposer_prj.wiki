@@ -1,2 +1,3 @@
-<p>[bit midi](https://bitmidi.com/)</p>
-<p>[vgmusic](https://www.vgmusic.com/)</p>
+[bit midi](https://bitmidi.com/)
+<br>
+[vgmusic](https://www.vgmusic.com/)
