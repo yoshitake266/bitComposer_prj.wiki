@@ -55,6 +55,20 @@
       - hello.html
     - run.py
 
+  hello.html
+  ```html
+  <!doctype html>
+  <html>
+  <head>
+    <meta charset='utf-8'>
+    <title>Hello World</title>
+  </head>
+  <body>
+    <h1>Hello World</h1>
+  </body>
+  </html>
+
+  ```
   run.py
   ```python
     from flask import render_template
@@ -63,3 +77,6 @@
     def hello():
       return render_template('hello.html')
   ```
+
+## FlaskのテンプレートエンジンであるJinja2
+  - Flask用のJavaScriptのようなもの
