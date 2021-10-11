@@ -2,10 +2,13 @@
 
 ```js
 
-console.log('Hello');
+console.log(<h1>'Hello'</h1>);
 
 ```
-
+- 改行なし
+```js
+process.stdout.write('<h1>Hello<h1>');
+```
 ### 変数の宣言
 
 ```js
@@ -19,6 +22,8 @@ console.log(name);
 ```
 - テンプレートリテラル
 ```js
+//バッククォートで囲う
 console.log(`Hello ${name}`); //Hello jun
 ```
+
 
