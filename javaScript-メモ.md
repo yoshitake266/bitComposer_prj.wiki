@@ -19,6 +19,6 @@ console.log(name);
 ```
 - テンプレートリテラル
 ```js
-console.log(` Hello ${name} `); //Hello jun
+console.log(`Hello ${name}`); //Hello jun
 ```
 
