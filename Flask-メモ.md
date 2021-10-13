@@ -25,7 +25,16 @@
     if __name__ == '__main__':
       app.run(debug=True) #  開発者モードでサーバを立ち上げる
   ```
-
+## Anaconda Promptで起動
+```cmd
+> python run.py
+```
+- 開発者モード
+```cmd
+> set FLASK_APP=run.py
+> set FLASK_ENV=development
+> flask run
+```
 ## 複数のHTMLを配置
   run.py
   ```python
@@ -111,12 +120,13 @@
       #送信にファイルがあるかチェック
       if 'file' not in request.files:
         flash('No file part')
+        #送信元のurlを返信
         return redirect(request.url)
       file = request.files['file']
 
       if file.filename == '':
         flash('No selected file')
-        return(request.url)
+        return redirect(request.url)
       elif file and allowed_file(file.filename)
         filename = secure_filename(file.filename)
         #ファイルを保存
