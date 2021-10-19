@@ -88,25 +88,15 @@
       return render_template('hello.html')
   ```
 
-## FlaskのテンプレートエンジンであるJinja2
-  - Flask用のJavaScriptのようなもの
-
-## 送信されたファイルをアップロード・ダウンロード
+## 送信されたファイルをサーバにアップロード
   
   run.py
   ```python
-    import os
-    from flask import Flask, flash, request, redirect, url_for
-    from flask import render_template
-    from flask import send_directory
-    from werkzeug.utils import secure_filename
-    from datetime import timedelta
-
+    #サーバ内のuploadするフォルダ
     UPLOAD_FOLDER = './uploads'
     #許可する拡張子
     Allowed_Extentions = {'txt', 'pdf', 'png'}
 
-    app = Flask(__name__)
     #ダウンロードするフォルダ
     app.config['UPLOAD_FOLDER'] = UPLOAD_FOLDER
     #アップロードファイルの容量(16MBまで)
@@ -117,29 +107,34 @@
 
     @app.route('/', methods=['GET','POST'])
     def upload_file():
+
       #送信にファイルがあるかチェック
       if 'file' not in request.files:
         flash('No file part')
         #送信元のurlを返信
         return redirect(request.url)
+
+      #'file'でidを指定
       file = request.files['file']
 
       if file.filename == '':
         flash('No selected file')
         return redirect(request.url)
-      elif file and allowed_file(file.filename)
+      elif file and allowed_file(file.filename):
         filename = secure_filename(file.filename)
         #ファイルを保存
         file.save(os.path.join(app.config['UPLOAD_FOLDER'], filename))
 
       return render_template('form.html')
 
+    if __name__ == '__main__':
+      app.run(debug=True)
+  ```
+
+## サーバからファイルをダウンロード
+  ```python
     @app.route('/uploads/<name>')
     def download_file(name):
       #フォルダのファイルをダウンロード
       return send_from_directory(app.config['UPLOAD_FOLDER']), name)
-
-    if __name__ == '__main__':
-      app.run(debug=True)
-
-　```
+  ```
