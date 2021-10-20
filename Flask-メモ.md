@@ -71,10 +71,14 @@
   <html>
   <head>
     <meta charset='utf-8'>
-    <title>Hello World</title>
+    <title>Hello</title>
   </head>
   <body>
-    <h1>Hello World</h1>
+    {% if name %}
+      <h1>Hello {{ name }}</h1>
+    {% else %}
+      <h1>Hello World</h1>
+    {% endif %}
   </body>
   </html>
 
