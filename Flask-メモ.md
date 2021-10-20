@@ -87,9 +87,9 @@
   ```python
     from flask import render_template
 
-    @app.route('/')
-    def hello():
-      return render_template('hello.html')
+    @app.route('/<name>')
+    def hello(name=None):
+      return render_template('hello.html', name=name)
   ```
 
 ## 送信されたファイルをサーバにアップロード
