@@ -22,7 +22,7 @@
 `CCCC`
 ## 調号を変える:K
 `K:G`
-CCCC
+
 ## 音価を変える
 `C1/4 C1/2 C C2 C3 C4`
 ## 小節線を書く
@@ -49,4 +49,3 @@ CCCC
 [参考資料](https://qiita.com/stkay/items/08e7fe5ec1f5546f89a8)
 
 [クイックエディタ](https://editor.drawthedots.com/)
-[公式ページ](https://)
