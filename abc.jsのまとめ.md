@@ -6,6 +6,7 @@
 [abc.js プラグイン](https://www.abcjs.net/#where)
 
 ## 2. 読み込み
+`<meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>`
 ` <script src="abcjs-plugin-min.js" type="text/javascript"></script>`
 
  # 3. 使用API
