@@ -1,11 +1,12 @@
 # abc.jsは楽譜作成と楽譜の表示ができる
 
 
-## 1. インストール   
-`$ npm i abcjs` 
+## 1. インストール   (プラグイン)
+
+[abc.js プラグイン](https://www.abcjs.net/#where)
 
 ## 2. 読み込み
-`import abc.js from "abc.js";`
+` <script src="abcjs-plugin-min.js" type="text/javascript"></script>`
 
  # 3. 使用API
 # 楽譜を表示するコード　
