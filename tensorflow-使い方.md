@@ -9,4 +9,6 @@ model.add(Lambda((lambda x: x/data_length), input_shape=(network_input.shape[0],
 
 model.add(LSTM(100, return_sequences=True)) 
 # return_sequences: 時系列データの途中のデータを学習するかどうか
+
+model.add(Dropout(0.3)) #ノードを減らす
 ```
