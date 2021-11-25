@@ -12,5 +12,5 @@ model.add(LSTM(100, return_sequences=True))
 
 model.add(Dropout(0.3)) #ノードを減らす
 
-model.add(Dense(10)) #全結合層  入力ノード数を設定
+model.add(Dense(10)) #全結合層  引数: 入力ノード数
 ```
