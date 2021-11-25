@@ -11,4 +11,6 @@ model.add(LSTM(100, return_sequences=True))
 # return_sequences: 時系列データの途中のデータを学習するかどうか
 
 model.add(Dropout(0.3)) #ノードを減らす
+
+model.add(Dense(10)) #全結合層  入力ノード数を設定
 ```
