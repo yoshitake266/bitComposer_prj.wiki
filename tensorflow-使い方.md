@@ -1,2 +1,12 @@
 ## TensorflowでRNNを使う
 - [tensorflowでRNN,LSTM,GRU](https://www.tensorflow.org/guide/keras/rnn?hl=ja)
+
+## 学習モデルを作る
+```
+model = Sequential()
+model.add(Lambda((lambda x: x/data_length), input_shape=(network_input.shape[0], network_input[1])))
+#学習データにラムダ式で前処理
+
+model.add(LSTM(100, return_sequences=True)) 
+# return_sequences: 時系列データの途中のデータを学習するかどうか
+```
