@@ -18,3 +18,6 @@ model.add(Dense(10)) #全結合層  引数: 入力ノード数
 
 model.add(Activation('softmax')) # 最終的な出力関数
 ```
+
+## 重みの保存
+- [モデルの保存](https://www.tensorflow.org/tutorials/keras/save_and_load?hl=ja)
