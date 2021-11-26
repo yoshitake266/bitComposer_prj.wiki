@@ -9,7 +9,7 @@
 ```
 ## フォルダの構成
   - templates : HTML文書を入れる
-  - static : cssを入れる
+  - static : cssやjavascriptなどを入れる
   - run.py : サーバの起動
 
 ## Hello Worldを表示
