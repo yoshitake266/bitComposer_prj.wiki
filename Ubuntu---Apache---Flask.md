@@ -32,9 +32,9 @@ from app import app as application #flaskのappをインポート
 ```
 
 # flaskをApacheのデフォルトぺージに設定
-~/appの内容を /var/www/html/appにリンク 
+プロジェクトフォルダを/var/www/html/appにリンク 
 ```
-$ sudo ln -sT ~/app /var/www/html/app
+$ sudo ln -sT ./app /var/www/html/app
 ```
 
 apacheのデフォルトの設定ファイルを編集 (新しく作ってもよい)
