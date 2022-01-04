@@ -30,6 +30,10 @@ import sys
 sys.path.insert(0,'/var/www/html/app') #rootからappへのファイルパス
 from app import app as application #flaskのappをインポート
 ```
+### フォルダ構成
+- myapp
+  - test.py
+  - wsgi.py
 
 # flaskをApacheのデフォルトぺージに設定
 プロジェクトフォルダを/var/www/html/appにリンク 
