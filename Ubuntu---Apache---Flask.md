@@ -64,3 +64,8 @@ $ sudo service apache2 restart
 - pythonのライブラリなどはsudoでインストールしなければ使えない
 - プログラムの中のファイルパスはrootディレクトリからの絶対パスで指定
 - もしサーバエラーが起こったら/var/log/apache2/error_logをlessコマンドで見てみる
+
+### 参考記事
+- [Ubuntu + Apache + Python + Flaskでサーバ構築](https://gb-j.com/column/ubuntu-flask/)
+- [Flask 公式(日本語)](https://msiz07-flask-docs-ja.readthedocs.io/ja/latest/deploying/mod_wsgi.html)
+- [Apacheのログの確認方法](https://nodoame.net/archives/5334)
