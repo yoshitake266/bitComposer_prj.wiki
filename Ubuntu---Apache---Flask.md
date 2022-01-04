@@ -46,7 +46,7 @@ $ sudo vi /etc/apache2/sites-enabled/000-default.conf
     DocumentRoot /var/www/html
 
     WSGIDaemonProcess app threads=5
-    WSGIScriptAlias /var/www/html/app/wsgi.py
+    WSGIScriptAlias / /var/www/html/app/wsgi.py
     WSGIApplicationGroup %{GLOBAL}
     <Directory app>
         WSGIProcessGroup app
