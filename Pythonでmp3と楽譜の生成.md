@@ -1,6 +1,8 @@
 # midi2audioでmidiからmp3に変換
 
 ## FluidSynthとmidi2audio,soundfontのインストール
+注: `windowで使う場合インストール後に環境PATHにbinフォルダを通す必要があります`
+
 まずは[FluidSynth](https://github.com/FluidSynth/fluidsynth/releases)をインストールします。<br>
 次に、Pathを通します。<br>
 Pathを通したら、`pip install midi2audio`をコマンドプロンプトに入力します。<br>
@@ -32,3 +34,8 @@ us['lilypondPath'] = 'C:/LilyPond/usr/bin/lilypond.exe'
    midi_stream.write('lily.png', '出力したいパス')
 ```
 と入力すれば楽譜が出てきます。
+
+# 参考記事
+- [music21 インストール・動作確認まで](https://ameblo.jp/delphinus1024/entry-12365205195.html)
+- [FluidSynth GitHub](https://github.com/FluidSynth/fluidsynth)
+- [PythonでMIDIをMP3またはWAV形式に変換](https://qiita.com/NoriakiOshita/items/7696ce5fa42d4cc02b0c)
