@@ -1,3 +1,4 @@
+[参考文献](https://web-breeze.net/web-piano-html5audio/)
 # WEBピアノ解説
 #  HTML
 ### Flaskの継承
@@ -57,8 +58,6 @@ abcjsのプラグインとcssのリンク
 `
 <button type="submit" id='commit' class="btn btn-outline-primary btn-lg" onclick="arrange_note()">送信</button>
 `
-
-
 `   <script type='text/javascript'>
         function selectionCallback(abcelem){
             var note = {};
@@ -86,4 +85,4 @@ abcjsのプラグインとcssのリンク
             }
         });
     </script>
-</body>`[参考文献](https://web-breeze.net/web-piano-html5audio/)
+</body>`
