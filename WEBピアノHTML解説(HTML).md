@@ -54,8 +54,9 @@ abcjsのプラグインとcssのリンク
 
 送信ボタン
 
-`<button type="submit" id='commit' class="btn btn-outline-primary btn-lg" onclick="arrange_note()">送信</button>
-    </form>`
+`
+<button type="submit" id='commit' class="btn btn-outline-primary btn-lg" onclick="arrange_note()">送信</button>
+`
 
 
 `   <script type='text/javascript'>
