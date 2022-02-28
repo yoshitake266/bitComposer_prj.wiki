@@ -58,7 +58,10 @@ abcjsのプラグインとcssのリンク
 `
 <button type="submit" id='commit' class="btn btn-outline-primary btn-lg" onclick="arrange_note()">送信</button>
 `
-`   <script type='text/javascript'>
+
+## textareaのabc記法の文字列の音を流す
+```   
+      <script type='text/javascript'>
         function selectionCallback(abcelem){
             var note = {};
             for(var key in abcelem){
@@ -66,9 +69,8 @@ abcjsのプラグインとcssのリンク
                 key !== "abslem")
                     note[key] = abcelem[key];
             }
-        }`
-
-        `new ABCJS.Editor('input_notes', { paper_id: "container",
+        }
+           new ABCJS.Editor('input_notes', { paper_id: "container",
             synth: {
                 el: "#audio",
                 options: { 
@@ -85,4 +87,5 @@ abcjsのプラグインとcssのリンク
             }
         });
     </script>
-</body>`
+</body>
+```
