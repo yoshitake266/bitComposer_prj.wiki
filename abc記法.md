@@ -27,3 +27,6 @@
 - L: 音符の単位 (1/4)
 - Q: テンポ (1/2=120) ("Allegro" 1/4=120)
 - K: 調性記号
+
+# 参考記事
+- [abc 記法法 2.2 版](https://www.ne.jp/asahi/music/marinkyo/ml/abc-regulo.html.ja)
