@@ -68,6 +68,7 @@ $ sudo service apache2 restart
 - pythonのライブラリはsudoでインストールしなければ使えない
 - pythonプログラムの中のファイルパスはrootディレクトリからの絶対パスで指定
 - もしサーバエラーが起こったら `/var/log/apache2/error.log`をcatコマンドで見てみる
+- 権限によってファイルがアクセスできないことがあるのでファイルやフォルダの権限の確認をする
 
 ### 参考記事
 - [Ubuntu + Apache + Python + Flaskでサーバ構築](https://gb-j.com/column/ubuntu-flask/)
