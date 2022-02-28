@@ -1,5 +1,9 @@
 [参考文献ピアノ](https://web-breeze.net/web-piano-html5audio/)
+
 [abc.js公式サイト](https://paulrosen.github.io/abcjs/overview/purpose.html)
+
+詳しくは　bitComposer_prj/presentation/Tech_students/WEBpagepiano.pptx
+
 # WEBピアノ解説
 #  HTML
 ### Flaskの継承
