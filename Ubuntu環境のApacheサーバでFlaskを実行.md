@@ -10,20 +10,6 @@ $ sudo apt install apache2
 $ apt-get install libapache2-mod-wsgi-py3
 ```
 
-# test.pyを作成
-```
-from flask import flask
-
-app = Flask(__name__)
-
-@app.route('/')
-def hello():
-    return 'hello'
-
-if __name__ = '__main__':
-    app.run()
-```
-
 # wsgi.pyを作成
 ```
 import sys
