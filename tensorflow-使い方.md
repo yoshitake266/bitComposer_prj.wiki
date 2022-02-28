@@ -5,12 +5,12 @@
 ```
 model = Sequential()
 model.add(Lambda((lambda x: x/data_length), input_shape=(network_input.shape[0], network_input[1])))
-#学習データをラムダ式で前処理
+#学習データをラムダ式で前処理 
 
 model.add(LSTM(100, return_sequences=True)) 
-# return_sequences: 時系列データの途中のデータを学習に含めるか
+# return_sequences: 時系列データを学習に含めるか
 
-model.add(LSTM(100))
+model.add(LSTM(100)) 
 
 model.add(Dropout(0.3)) #ノードを減らす
 
