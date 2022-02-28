@@ -24,7 +24,6 @@ midi = converter.parse(file)
 #トラックのリスト
 parts = instrument.patitionByInstrument(midi)
 
-#トラックから情報を取り出す
+#トラックから音情報を取り出す
 parts.parts[0].recurse()
-
 ```
