@@ -27,7 +27,8 @@ us['lilypondPath'] = 'C:/LilyPond/usr/bin/lilypond.exe'
 `from music21 import *`を入力します。<br>
 音符は適当に入力してください。<br>
 入力し終わったら、
-```midi_stream = stream.Stream(音符のかたまり)
+```
+　 midi_stream = stream.Stream(音符)
    midi_stream.write('lily.png', '出力したいパス')
 ```
 と入力すれば楽譜が出てきます。
