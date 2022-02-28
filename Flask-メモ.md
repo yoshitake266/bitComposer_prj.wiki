@@ -3,7 +3,7 @@
 　　- フレームワーク : アプリの基盤となるソフトウェア
   - Pythonでアプリケーションを簡単に作れる
 
-## インストール
+## インストール (Anaconda Promptにて)
 ```bash
    $ pip install Flask
 ```
