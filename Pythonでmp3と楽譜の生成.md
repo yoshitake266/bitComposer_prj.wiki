@@ -18,7 +18,8 @@ soundfontはどこかでダウンロードしてください。
 ## Lilypondのインストールとmusic21にパスを通す
 まずは[lilypond](https://lilypond.org/download.ja.html)をインストールします。使っているOSのやつをインストールしてください。<br>
 次に、music21にPathを通します。通し方は
-```from music21 import *
+```
+from music21 import *
 us = environment.UserSettings() 
 us.create() #最初の時だけ
 us['lilypondPath'] = 'C:/LilyPond/usr/bin/lilypond.exe'
