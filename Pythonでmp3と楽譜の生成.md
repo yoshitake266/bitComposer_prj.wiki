@@ -22,7 +22,7 @@ soundfontはどこかでダウンロードしてください。
 from music21 import *
 us = environment.UserSettings() 
 us.create() #最初の時だけ
-us['lilypondPath'] = 'C:/LilyPond/usr/bin/lilypond.exe'
+us['lilypondPath'] = 'C:/LilyPond/usr/bin/lilypond.exe' #lilypond.exeへのPath
 ```
 です。
 
