@@ -1,4 +1,4 @@
-ファイル /WEBPIANO.js
+ファイル /webapp/static/WEBPIANO.js
 
 {pckey =　キーボードのキー
 
